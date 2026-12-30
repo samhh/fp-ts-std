@@ -4,8 +4,8 @@ The missing pseudo-standard library for [fp-ts](https://gcanti.github.io/fp-ts/)
 
 Documentation: [samhh.github.io/fp-ts-std](https://samhh.github.io/fp-ts-std/)
 
-> [!NOTE]
-> fp-ts-std is no longer actively developed as the fp-ts ecosystem is broadly migrating to [Effect](https://effect.website). It is still maintained with respect to bug fixes and accepting contributions.
+> [!WARNING]
+> fp-ts-std is no longer in development as the fp-ts ecosystem is broadly migrating to [Effect](https://effect.website).
 
 ## Installation
 
